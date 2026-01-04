@@ -1,0 +1,50 @@
+body{
+    background-color:lawngreen;
+
+}
+a:link{
+    color:yellowgreen;
+
+}
+a:visited{
+    color:gold;
+
+}
+a:hover{
+    color:turquoise;
+}
+a:active{
+    color:darkblue;
+}
+button:hover{
+    background-color:lightgrey;
+}
+button:active{
+    color:white;
+}
+li:nth-child(even){
+    background-color:skyblue;
+}
+li:nth-child(odd){
+    background-color:powderblue;
+}
+h1{
+    text-shadow:0px 0px 5px yellow,0px -5px 5px salmon;
+    box-shadow:5px 5px 5px black;
+}
+h1:hover{
+    box-shadow:5px 5px 5px lawngreen;
+}
+.fa-solid {
+    font-size:200px;
+    
+    color:turquoise;
+}
+.fa-brands {
+    color:red;
+    font-size:200px;
+}
+.fa-brands fa twitter {
+    
+    font-size: 200px;
+}
